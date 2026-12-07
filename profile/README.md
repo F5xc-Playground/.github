@@ -6,7 +6,7 @@
 
 <p align="center">
   Side projects for <a href="https://www.f5.com/products/distributed-cloud-services">F5 Distributed Cloud</a>, built by F5ers.<br>
-  Not official, not supported, mostly useful.
+  Not official, not supported, hopefully useful.
 </p>
 
 ---
