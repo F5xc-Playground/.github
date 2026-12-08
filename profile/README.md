@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="logo.svg" alt="F5 XC Playground" width="160">
+  <img src="banner.svg" alt="F5xc Playground" width="100%">
 </p>
-
-<h2 align="center">F5 XC Playground</h2>
 
 <p align="center">
   Side projects for <a href="https://www.f5.com/products/distributed-cloud-services">F5 Distributed Cloud</a>, built by F5ers.<br>
