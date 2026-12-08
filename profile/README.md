@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" alt="F5xc Playground" width="100%">
+  <img src="banner.svg" alt="F5xc Playground" width="75%">
 </p>
 
 <p align="center">
